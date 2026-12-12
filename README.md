@@ -13,7 +13,7 @@ Chủ đề: đề xuất dùng ChatGPT hỗ trợ nhóm sinh viên cùng học 
 | [Memo quyết định](report/decision-memo.md) | Đề xuất **Tiếp tục trong phạm vi hiện tại**, kết quả, điều kiện và bước tiếp theo. |
 | [Chỉ mục báo cáo](report/README.md) | Cách đọc hồ sơ và trạng thái hoàn thiện. |
 
-**Trạng thái:** Đã cập nhật số đo thực tế theo xác nhận của người thực hiện: M1=90%, M3=8%, M4=98%, M5=0; W1 30→17, W2 45→25, W3 60→35 phút, đều tiết kiệm trên 30%. M2 tổng hợp gửi 42% chưa có cách gộp; phép tính từ thời gian ba W với trọng số bằng nhau cho 43,0%. Kỳ đo/cỡ mẫu chưa cung cấp; A1/A2 vẫn là giả thuyết. Quyết định: tiếp tục có kiểm soát, chưa xác nhận đủ điều kiện mở rộng. Xem [rà soát rubric](report/review-checklist.md) để biết phần đã kiểm và bằng chứng còn cần bổ sung.
+**Trạng thái:** Đã cập nhật số đo thực tế theo xác nhận của người thực hiện: M1=90%, M3=8%, M4=98%, M5=0; W1 30→17, W2 45→25, W3 60→35 phút, đều tiết kiệm trên 30%. M2 tổng hợp gửi 42% chưa có cách gộp; phép tính từ thời gian ba W với trọng số bằng nhau cho 43,0%. Đợt thực tế: **5 người, 2 tuần, 100 bản nháp; 90/100 đạt yêu cầu, 8/100 làm lại, 98/100 tuân thủ, 0 sự cố nghiêm trọng**. Ngày cụ thể/phân bổ theo W chưa cung cấp; A1/A2 vẫn là giả thuyết. Cập nhật dữ liệu bổ sung ngày 13/12/2026 (UTC+7). Quyết định: tiếp tục có kiểm soát, chưa xác nhận đủ điều kiện mở rộng. Xem [rà soát rubric](report/review-checklist.md) để biết phần đã kiểm và bằng chứng còn cần bổ sung.
 
 Phần dưới giữ nguyên hướng dẫn của đề bài để tiện đối chiếu.
 

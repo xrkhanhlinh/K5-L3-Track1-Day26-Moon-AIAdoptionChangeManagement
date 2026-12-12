@@ -2,16 +2,16 @@
 
 **Người phụ trách:** Nguyễn Thị Khánh Linh · **MSSV:** 2A202603845 · **Nhóm:** Moon.
 
-**Cập nhật:** 12/12/2026 (UTC+7). **Quyết định: TIẾP TỤC trong phạm vi hiện tại**, duy trì kiểm nguồn và QA. Người thực hiện xác nhận bảng kết quả là số đo thực tế; tiêu đề “Kết quả giả định” ghi nhầm. Chưa xác nhận đủ điều kiện mở rộng.
+**Cập nhật:** 13/12/2026 (UTC+7). **Quyết định: TIẾP TỤC trong phạm vi hiện tại**, duy trì kiểm nguồn và QA. Người thực hiện xác nhận bảng kết quả là số đo thực tế; tiêu đề “Kết quả giả định” ghi nhầm. Chưa xác nhận đủ điều kiện mở rộng.
 
 ## 1. Trạng thái dữ liệu và phạm vi
 
-Người thực hiện đã cung cấp và xác nhận số đo thực tế: M1=90%, M2 tổng hợp=42%, M3=8%, M4=98%, M5=0; thời gian W1 30→17, W2 45→25, W3 60→35 phút. Ngày nhận kết quả là 12/12/2026, không phải ngày đo. Chưa cung cấp kỳ đo, cỡ mẫu, tử số/mẫu số, thống kê từng ca, tên học phần hoặc kết quả QA độc lập. Các bước workflow chi tiết là mô hình cần đối chiếu với thực tế; A1/A2 vẫn là giả thuyết. Các target dưới đây dùng theo bảng mới nhất của người thực hiện; chưa xác nhận đã được đặt trước khi đo.
+Người thực hiện đã cung cấp và xác nhận số đo thực tế: M1=90%, M2 tổng hợp=42%, M3=8%, M4=98%, M5=0; thời gian W1 30→17, W2 45→25, W3 60→35 phút. Ngày nhận kết quả là 12/12/2026, không phải ngày đo. Thông tin bổ sung ngày 13/12/2026: 5 người tham gia, thử nghiệm 2 tuần, 100 bản nháp, 90 bản đạt yêu cầu; công việc làm lại 8/100, trường hợp tuân thủ 98/100, 0 sự cố nghiêm trọng. Chưa cung cấp ngày bắt đầu/kết thúc, phân bổ số ca theo W, thống kê từng ca, tên học phần hoặc kết quả QA độc lập. Các bước workflow chi tiết là mô hình cần đối chiếu với thực tế; A1/A2 vẫn là giả thuyết. Các target dưới đây dùng theo bảng mới nhất của người thực hiện; chưa xác nhận đã được đặt trước khi đo.
 
 | Thành phần | Phạm vi đề xuất |
 |---|---|
 | Một công cụ AI | ChatGPT, dùng để tạo bản nháp từ các đoạn tài liệu được người học cung cấp và được phép xử lý. Không giả định AI tự truy cập LMS, sách hoặc dữ liệu riêng. |
-| Một nhóm người dùng chính | Sinh viên cùng học một học phần lý thuyết, tự nguyện tham gia nhóm ôn tập. Học phần và danh sách người tham gia cần được Linh xác nhận trước D1. |
+| Một nhóm người dùng chính | 5 người tham gia thử nghiệm trong nhóm sinh viên cùng học một học phần lý thuyết. Tên học phần chưa cung cấp; không công khai danh tính người tham gia. |
 | Mục tiêu nghiệp vụ | Tạo ghi chú/câu hỏi đúng với tài liệu, giảm thời gian hoàn thành và làm lại, vẫn bảo đảm người học giải thích và kiểm chứng được nội dung. |
 | Ba workflow | W1: tạo bản tóm tắt; W2: tạo bộ câu hỏi tự ôn; W3: xử lý một nội dung học tập chưa thống nhất. Đây là ba loại yêu cầu riêng, không phải ba bước của một việc. |
 | Người nhận đầu ra | Người yêu cầu học tập và người kiểm tra; chỉ đưa vào kho học tập chung sau khi người có trách nhiệm duyệt. |
@@ -46,15 +46,29 @@ Các luồng chi tiết là mô hình thiết kế, chưa có nhật ký để x
 |---|---|---|---|
 | Sẵn sàng | Có người phụ trách và chủ đề đề xuất; chưa có học phần/nguồn được duyệt. | Chưa đủ dữ liệu | D1–D3: Linh xác nhận nhu cầu, quyền dùng tài liệu, người tham gia và người QA. Thiếu một điều kiện thì chưa pilot. |
 | Workflow | Đã có thời gian trước/sau cho W1–W3; chi tiết thao tác cần đối chiếu. | Chưa đủ dữ liệu | D1–D3: theo dõi ít nhất một ca mỗi loại; ghi bước, thời gian kiểm và lý do làm lại sau khi có sự đồng ý. |
-| Con người | M4 tuân thủ được báo cáo 98%; chưa có khảo sát riêng về động lực/khả năng. | Chưa đủ dữ liệu | Hỏi người tham gia vì sao chọn/bỏ AI và cho thực hiện một ca; phân biệt thiếu kỹ năng với thiếu quyền hoặc không phù hợp. Không chấm ADKAR bằng suy đoán. |
+| Con người | 5 người tham gia; M4 tuân thủ 98/100=98% trong 2 tuần; chưa có khảo sát riêng về động lực/khả năng. | Chưa đủ dữ liệu | Hỏi người tham gia vì sao chọn/bỏ AI và cho thực hiện một ca; phân biệt thiếu kỹ năng với thiếu quyền hoặc không phù hợp. Không chấm ADKAR bằng suy đoán. |
 | Tin cậy | M1=90%, M3=8%, M5=0 theo bảng thực tế; chưa có bản nháp/QA từng ca. | Chưa đủ dữ liệu | E2: QA bản nháp thô, đánh dấu lỗi không có nguồn/sai nguồn/diễn giải sai; kiểm đường chuyển cấp. |
-| Đo lường | Đã nhận bảng M1–M5 và thời gian trước/sau của ba W; còn thiếu kỳ đo/cỡ mẫu. | Đã đo theo xác nhận; hồ sơ tái kiểm còn thiếu | E1: kiểm nhóm có sổ đo riêng hay không; chuẩn hóa M1–M5, thu baseline trước khi so sánh. |
+| Đo lường | Đã có 5 người, 2 tuần, 100 bản nháp; M1=90/100, M3=8/100, M4=98/100; phân bổ theo W và ngày cụ thể chưa có. | Đã đo theo xác nhận; hồ sơ tái kiểm còn thiếu | E1: kiểm nhóm có sổ đo riêng hay không; chuẩn hóa M1–M5, thu baseline trước khi so sánh. |
 
 Không kết luận người dùng thiếu động lực hoặc kỹ năng từ việc chưa có dữ liệu. Ưu tiên kiểm hai giả thuyết có thể thay đổi trực tiếp bước xác minh và bàn giao.
 
 ## 4. Bằng chứng đã nhận và kế hoạch bổ sung
 
-- **KQ1:** Bảng M1–M5 và mục tiêu do người thực hiện cung cấp, được xác nhận là số đo thực tế trong phiên làm việc 12/12/2026. Không suy ra kỳ đo/cỡ mẫu từ ngày nhận.
+**KQ3 — Bổ sung thực nghiệm ngày 13/12/2026:** 5 người tham gia trong 2 tuần; 100 bản nháp, 90 bản đạt yêu cầu; 8/100 công việc phải làm lại; 98/100 trường hợp tuân thủ; 0 sự cố nghiêm trọng. Nguồn: người thực hiện cung cấp trong phiên làm việc. Đây là một đợt thử nghiệm kéo dài 2 tuần, chưa phải bằng chứng về hai kỳ 14 ngày liên tiếp.
+
+| Nội dung đợt thử nghiệm | Kết quả được cung cấp |
+|---|---:|
+| Người tham gia | 5 người |
+| Thời gian thử nghiệm | 2 tuần |
+| Tổng bản nháp | 100 |
+| Bản nháp đạt yêu cầu | 90/100 = 90% |
+| Công việc phải làm lại | 8/100 = 8% |
+| Trường hợp tuân thủ | 98/100 = 98% |
+| Sự cố nghiêm trọng | 0 |
+
+100 bản nháp là mẫu số M1; hai mẫu số 100 công việc/trường hợp của M3/M4 được giữ theo báo cáo, chưa suy ra mỗi bản nháp tương ứng đúng một công việc. Số liệu được tạo bởi 5 người nên các bản nháp có thể phụ thuộc theo người; không xem 100 bản là 100 người tham gia độc lập. Không tự phân đều số ca cho ba workflow hoặc suy ra ngày bắt đầu/kết thúc từ thời lượng 2 tuần.
+
+- **KQ1:** Bảng M1–M5 và mục tiêu do người thực hiện cung cấp, được xác nhận là số đo thực tế trong phiên làm việc 12/12/2026. Thời lượng/cỡ mẫu được bổ sung tại KQ3; không suy ra ngày đo từ ngày nhận.
 - **KQ2:** Thời gian trước/sau W1 30→17, W2 45→25, W3 60→35 phút. Chưa xác nhận là trung bình, trung vị hay ca đại diện; chưa có trọng số số ca.
 - **KT1:** Kiểm phép tính từ KQ2: tiết kiệm từng W là 43,3%, 44,4%, 41,7%. Phép gộp ba W với trọng số bằng nhau cho 43,0%, tính từ giá trị chưa làm tròn; đây không phải phép đo mới.
 - **E1–E3 bên dưới:** Danh mục bằng chứng cần bổ sung từ hồ sơ sẵn có hoặc thu ở kỳ tiếp theo. Các mốc D là thiết kế tham chiếu, không được coi là lịch/cỡ mẫu của đợt đã đo.
@@ -134,11 +148,11 @@ Nguồn là KQ1/KQ2 do người thực hiện cung cấp và xác nhận. Chưa 
 
 | Mã, cấp, công thức đo lại | Baseline / kết quả | Target / đánh giá | Nguồn, owner, kỳ đo và hành động khi xấu |
 |---|---|---|---|
-| M1 — Sản phẩm: Draft Acceptance Rate. Số ca bản nháp AI đầu đạt toàn bộ checklist / tổng ca khởi chạy AI ×100%. AI không trả nháp tính không đạt; chấm trước người sửa. Cần đối chiếu định nghĩa với đợt đã đo. | Baseline chưa cung cấp; kết quả **90%**. | **≥85% — Đạt theo tỷ lệ được gửi**. Cao hơn tốt. | KQ1; QA chấm, Linh tổng hợp. Kỳ đo/cỡ mẫu chưa cung cấp. Kỳ tiếp 14 ngày; <85% thì kiểm loại lỗi, sửa nguồn/prompt và thu hẹp phạm vi nếu cần. |
-| M2 — Workflow: Time Saving. Theo từng W: (T_trước−T_sau)/T_trước×100%, T_trước>0; giữ cùng loại thống kê và ranh giới thời gian. | W1 **30→17 phút, 43,3%**; W2 **45→25, 44,4%**; W3 **60→35, 41,7%**. Tổng hợp được gửi **42%**, chưa kèm cách gộp. | **≥30% — Cả ba W đạt** theo thời gian được gửi. Cao hơn tốt; tương đương T_sau/T_trước≤0,70. | KQ2/KT1; Linh. Kỳ đo và số ca từng W chưa cung cấp. W nào <30% thì tách chờ/kiểm/sửa, bỏ thao tác trùng và bố trí QA; chưa mở rộng. |
-| M3 — Workflow: Rework Rate. Số ca sửa lớn do lỗi trong 7 ngày sau bàn giao / số ca đã đủ 7 ngày theo dõi ×100%. Quy tắc 7 ngày là chuẩn đo tiếp; cần đối chiếu hậu kiểm đợt đã đo. | Baseline chưa cung cấp; kết quả **8%**. | **≤10% — Đạt theo tỷ lệ được gửi**. Thấp hơn tốt. | KQ1; QA xác minh, Linh tổng hợp. Kỳ tiếp 14 ngày và chốt sau 7 ngày hậu kiểm; >10% thì tạm dừng loại đầu ra có lỗi, kiểm lại nguồn/checklist và sửa. |
-| M4 — Workflow: Compliance Rate. Số ca đủ xác nhận quyền, nhãn nguồn, người nhận, checklist, dấu duyệt trước chia sẻ / tổng ca đủ điều kiện bàn giao ×100%. Cần đối chiếu tiêu chí đợt đã đo. | Baseline chưa cung cấp; kết quả **98%**. | **≥95% — Đạt theo tỷ lệ được gửi**. Cao hơn tốt. | KQ1; Linh tổng hợp. Kỳ tiếp 14 ngày; <95% thì rút gọn phiếu và hỗ trợ tại bước thiếu. Bổ sung số tuân thủ/tổng số, không suy đoán thái độ người học. |
-| M5 — Workflow: Incident Count. Số sự cố nghiêm trọng toàn phạm vi vận hành, gồm vi phạm quyền nguồn, lộ dữ liệu hoặc phát hành kết luận trọng yếu sai chưa bị chặn. | Baseline chưa cung cấp; kết quả được báo cáo **0 sự cố**; kỳ/phạm vi giám sát chưa cung cấp. | **0 nghiêm trọng — Đạt theo số được gửi**. | KQ1; Linh quản sổ, QA xác minh. Theo dõi liên tục; ≥1 thì dừng ngay bước liên quan, dừng toàn bộ tải nguồn nếu sự cố quyền/dữ liệu; thu hồi/đính chính trong 24 giờ. |
+| M1 — Sản phẩm: Draft Acceptance Rate. Số ca bản nháp AI đầu đạt toàn bộ checklist / tổng ca khởi chạy AI ×100%. AI không trả nháp tính không đạt; chấm trước người sửa. Cần đối chiếu định nghĩa với đợt đã đo. | Baseline chưa cung cấp; **90/100 bản nháp = 90%**, trên đợt 2 tuần với 5 người. | **≥85% — Đạt theo tỷ lệ được gửi**. Cao hơn tốt. | KQ1/KQ3; QA chấm, Linh tổng hợp. Đợt thực tế: 2 tuần, 100 bản nháp; cần xác nhận việc chấm trước người sửa. Kỳ tiếp 14 ngày; <85% thì kiểm loại lỗi, sửa nguồn/prompt và thu hẹp phạm vi nếu cần. |
+| M2 — Workflow: Time Saving. Theo từng W: (T_trước−T_sau)/T_trước×100%, T_trước>0; giữ cùng loại thống kê và ranh giới thời gian. | W1 **30→17 phút, 43,3%**; W2 **45→25, 44,4%**; W3 **60→35, 41,7%**. Tổng hợp được gửi **42%**, chưa kèm cách gộp. | **≥30% — Cả ba W đạt** theo thời gian được gửi. Cao hơn tốt; tương đương T_sau/T_trước≤0,70. | KQ2/KQ3/KT1; Linh. Thử nghiệm 2 tuần; số ca từng W và loại thống kê thời gian chưa cung cấp. W nào <30% thì tách chờ/kiểm/sửa, bỏ thao tác trùng và bố trí QA; chưa mở rộng. |
+| M3 — Workflow: Rework Rate. Đợt đã đo: số công việc phải làm lại / tổng công việc được ghi nhận ×100%. Kỳ tiếp chuẩn hóa thành sửa lớn do lỗi trong 7 ngày sau bàn giao / số ca đủ 7 ngày theo dõi; chưa xác nhận đợt đã đo dùng cửa sổ này. | Baseline chưa cung cấp; **8/100 công việc = 8%** trong đợt 2 tuần. | **≤10% — Đạt theo tỷ lệ được gửi**. Thấp hơn tốt. | KQ1/KQ3; QA xác minh, Linh tổng hợp. Kỳ đã báo cáo 2 tuần; kỳ tiếp 14 ngày và chốt sau 7 ngày hậu kiểm; >10% thì tạm dừng loại đầu ra có lỗi, kiểm lại nguồn/checklist và sửa. |
+| M4 — Workflow: Compliance Rate. Số ca đủ xác nhận quyền, nhãn nguồn, người nhận, checklist, dấu duyệt trước chia sẻ / tổng ca đủ điều kiện bàn giao ×100%. Cần đối chiếu tiêu chí đợt đã đo. | Baseline chưa cung cấp; **98/100 trường hợp = 98%** trong đợt 2 tuần. | **≥95% — Đạt theo tỷ lệ được gửi**. Cao hơn tốt. | KQ1/KQ3; Linh tổng hợp. Đã có tử số 98/mẫu số 100; kỳ tiếp 14 ngày; <95% thì rút gọn phiếu và hỗ trợ tại bước thiếu. Đối chiếu checklist tuân thủ, không suy đoán thái độ người học. |
+| M5 — Workflow: Incident Count. Số sự cố nghiêm trọng toàn phạm vi vận hành, gồm vi phạm quyền nguồn, lộ dữ liệu hoặc phát hành kết luận trọng yếu sai chưa bị chặn. | Baseline chưa cung cấp; **0 sự cố nghiêm trọng** được báo cáo trong đợt 2 tuần, nhóm 5 người. | **0 nghiêm trọng — Đạt theo số được gửi**. | KQ1/KQ3; Linh quản sổ, QA xác minh. Theo dõi liên tục; ≥1 thì dừng ngay bước liên quan, dừng toàn bộ tải nguồn nếu sự cố quyền/dữ liệu; thu hồi/đính chính trong 24 giờ. |
 
 ### Kiểm lại M2
 
@@ -153,7 +167,7 @@ Nguồn là KQ1/KQ2 do người thực hiện cung cấp và xác nhận. Chưa 
 
 ### Quy tắc tái kiểm và dữ liệu còn thiếu
 
-1. Linh bổ sung kỳ đo, số người, số ca từng W, tử số/mẫu số M1/M3/M4, tiêu chí QA, thời gian hậu kiểm và cách gộp M2 từ hồ sơ đã có. Không tự suy ra mẫu số từ tỷ lệ.
+1. Đã ghi nhận 5 người, 2 tuần, 100 bản nháp, M1=90/100, M3=8/100, M4=98/100 và M5=0. Linh bổ sung ngày bắt đầu/kết thúc, số ca từng W, tiêu chí QA, thời gian hậu kiểm và cách gộp M2 từ hồ sơ đã có; không tự suy ra phân bổ ca từ tổng mẫu.
 2. Kỳ đo tiếp thu ca liên tiếp trong 14 ngày, mục tiêu ≥30 ca, ít nhất 10 ca mỗi W cho M2. M1 cần riêng ≥30 ca khởi chạy AI; M3 ≥30 ca đủ hậu kiểm 7 ngày; M4 ≥30 ca bàn giao. Đây là kế hoạch kỳ tiếp, không phải cỡ mẫu đã đo.
 3. Mẫu số 0 là không áp dụng/chưa đủ dữ liệu. Công bố số thiếu và ca bị loại cùng lý do. Ca chậm, AI lỗi, sửa lớn vẫn giữ trong sổ. Ca quá hạn chưa có phương án kết thúc thì chưa tuyên bố đạt thời gian.
 4. Giữ cùng loại yêu cầu, điểm nhận/gửi và loại thống kê; ghi thời gian chờ và tách độ khó nguồn. Cơ cấu ca đổi thì so theo nhóm, không gộp để tạo cải thiện. Báo riêng ca kết thúc bằng thông báo giới hạn; không dùng tăng ca không giải quyết được để giảm thời gian.
@@ -166,7 +180,7 @@ Lịch dành cho giai đoạn tiếp theo, không phải ngày của đợt đo 
 
 | Mốc | Công việc / dữ liệu | Owner | Điều kiện qua | Nếu không qua |
 |---|---|---|---|---|
-| D1–D30 | Duy trì phạm vi hiện tại có QA; bổ sung hồ sơ đợt đã đo và cách gộp M2; kiểm quyền/nguồn; đo D1–D14, hậu kiểm M3 tới D21. Phản biện A→M→quyết định. | Linh điều phối; người làm ghi; QA kiểm. | Dữ liệu tái kiểm được, có quyền/QA và kỳ mới đủ mẫu đạt M1≥85%, từng W M2≥30%, M3≤10%, M4≥95%, M5=0. | Sửa hồ sơ hoặc bước lỗi, giữ/thu hẹp phạm vi an toàn; chưa mở rộng. Rủi ro nghiêm trọng thì dừng. |
+| D1–D30 | Duy trì phạm vi hiện tại có QA; bổ sung ngày cụ thể, phân bổ W, QA/hậu kiểm và cách gộp M2 của đợt 5 người/2 tuần; kiểm quyền/nguồn; đo D1–D14, hậu kiểm M3 tới D21. Phản biện A→M→quyết định. | Linh điều phối; người làm ghi; QA kiểm. | Dữ liệu tái kiểm được, có quyền/QA và kỳ mới đủ mẫu đạt M1≥85%, từng W M2≥30%, M3≤10%, M4≥95%, M5=0. | Sửa hồ sơ hoặc bước lỗi, giữ/thu hẹp phạm vi an toàn; chưa mở rộng. Rủi ro nghiêm trọng thì dừng. |
 | D31–D60 | Đo D31–D44, hậu kiểm tới D51; kỳ D45–D58 chốt M3 ở D65. Kiểm cơ cấu ca, lỗi lặp, tính duy trì. | Linh quản luồng; QA xác nhận. | D60 dùng kỳ đã đủ hậu kiểm để quyết định duy trì; không tính kỳ D45–D58 là đã hoàn tất M3 trước D65. | Sửa bước dưới ngưỡng, kiểm lại kỳ tiếp; không để tốc độ bù chất lượng/rủi ro. |
 | D61–D90 | Chốt kỳ trước D65; có thể đo D61–D74, hậu kiểm tới D81; xác nhận owner vận hành và quyền nguồn cho nhóm nhận. | Linh đề xuất; QA kiểm; owner nhóm nhận xác nhận. | Hai kỳ liên tiếp đủ dữ liệu cùng đạt mọi ngưỡng, không tăng ca không thể kết luận trong cùng nhóm độ khó, có owner/quyền thì xét mở rộng từng nhóm nhỏ. | Duy trì nhỏ hoặc Sửa; Dừng nếu rào chắn bị vi phạm. Học phần mới cần phạm vi/baseline riêng. |
 
@@ -178,7 +192,7 @@ Lịch dành cho giai đoạn tiếp theo, không phải ngày của đợt đo 
 |---|---|---|
 | DỪNG | M5≥1 bất kỳ lúc nào; mất quyền nguồn hoặc không có người duyệt chịu trách nhiệm. | Linh dừng bước liên quan ngay; sự cố quyền/dữ liệu dừng toàn bộ tải nguồn. QA thu hồi/đính chính trong 24 giờ; Linh kiểm xử lý trong 48 giờ. Chỉ thử lại khi đóng sự cố, quyền/QA được xác nhận và loại lỗi đã được kiểm lại. |
 | SỬA | M1<85%, một W M2<30%, M3>10%, M4<95%; dữ liệu kỳ mới thiếu mẫu/hậu kiểm, ca quá hạn chưa xử lý hoặc phép so không hợp lệ. | Linh/QA sửa bước A1/A2, bổ sung hồ sơ, giữ hoặc thu hẹp phạm vi an toàn. Kiểm lại kỳ 14 ngày, M3 sau thêm 7 ngày. Không công bố đủ điều kiện mở rộng khi còn thiếu bằng chứng. |
-| TIẾP TỤC trong phạm vi hiện tại | KQ1/KQ2 cho thấy số được báo cáo đều đạt ngưỡng mới nhất. Chưa xác nhận cỡ mẫu/hậu kiểm và hai kỳ liên tiếp. | Đề xuất duy trì phạm vi hiện tại có kiểm nguồn/QA, bổ sung hồ sơ và tái kiểm tại D30. Đây là quyết định có điều kiện từ số tổng hợp, chưa phải chứng nhận qua cổng định lượng đầy đủ. |
+| TIẾP TỤC trong phạm vi hiện tại | KQ1/KQ2 cho thấy số được báo cáo đều đạt ngưỡng mới nhất. Đã có 5 người, 2 tuần, 100 bản nháp và mẫu số M3/M4; chưa xác nhận hậu kiểm, phân bổ từng W và hai kỳ liên tiếp. | Đề xuất duy trì phạm vi hiện tại có kiểm nguồn/QA, bổ sung hồ sơ và tái kiểm tại D30. Đây là quyết định có điều kiện từ số tổng hợp, chưa phải chứng nhận qua cổng định lượng đầy đủ. |
 | TIẾP TỤC — XÉT MỞ RỘNG | D90 có hai kỳ liên tiếp đủ hậu kiểm đạt toàn bộ ngưỡng, dữ liệu so được, không tăng ca không kết luận được, có quyền nguồn và owner vận hành. | Linh đề xuất từng nhóm nhỏ; QA và nhóm nhận xác nhận điều kiện; đo lại sau 14 ngày và hậu kiểm 7 ngày. Chưa xác nhận điều kiện này từ bảng hiện tại. |
 
 Nếu thời gian tốt nhưng M1/M3 xấu thì Sửa; M5 có sự cố thì Dừng dù các chỉ số khác đạt. Lượt dùng AI cao không thay các điều kiện chất lượng.
@@ -189,7 +203,7 @@ Nếu thời gian tốt nhưng M1/M3 xấu thì Sửa; M5 có sự cố thì D�
 - **A1/A2 đã là nguyên nhân gốc chưa?** Chưa xác nhận; số tổng hợp hỗ trợ hiệu quả, cần E1–E3 để kiểm cơ chế và giải thích cạnh tranh.
 - **M2 tổng hợp nào dùng?** Giữ 42% theo nguồn gửi; phép gộp ba W bằng trọng số cho 43,0%. Dùng từng W để đối chiếu ngưỡng; bổ sung dữ liệu để chốt tỷ lệ toàn bộ ca.
 - **AI sai/thiếu quyền?** Chặn dùng, chuyển Linh/QA, xử lý thủ công; thiếu căn cứ thì thông báo giới hạn. Sự cố nghiêm trọng kích hoạt Dừng.
-- **Đủ điều kiện mở rộng chưa?** Chưa xác nhận vì còn thiếu kỳ đo, số ca, hậu kiểm và hai kỳ liên tiếp.
+- **Đủ điều kiện mở rộng chưa?** Đã có 5 người, 2 tuần và 100 bản nháp; chưa xác nhận phân bổ theo W, cửa sổ hậu kiểm và hai kỳ liên tiếp nên chưa đủ căn cứ mở rộng.
 - **Đã phản biện độc lập chưa?** Chưa có thông tin xác nhận; cần người không viết dashboard kiểm A→M→memo tại D30.
 
 Đã ghi nhận kết quả thực tế tích cực. Các phần chưa có bằng chứng được ghi rõ và có owner/mốc bổ sung; không tạo phỏng vấn, log, cỡ mẫu hay kết luận nguyên nhân thay cho dữ liệu còn thiếu.
