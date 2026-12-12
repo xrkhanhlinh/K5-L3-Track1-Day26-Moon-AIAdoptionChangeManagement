@@ -1,5 +1,22 @@
 # K5 · L3 · Track 1 · Day26 · AI Adoption & Change Management
 
+## Bài làm — Moon
+
+**Nguyễn Thị Khánh Linh · MSSV: 2A202603845 · Ngày lập: 12/12/2026 (UTC+7).**
+
+Chủ đề: đề xuất dùng ChatGPT hỗ trợ nhóm sinh viên cùng học một học phần lý thuyết, với ba workflow: tóm tắt tài liệu, tạo câu hỏi ôn tập và kiểm chứng nội dung chưa thống nhất.
+
+| Hồ sơ | Nội dung |
+|---|---|
+| [TEAM.md](TEAM.md) | Thông tin thành viên, phân công và đóng góp có AI hỗ trợ. |
+| [Dashboard Hành Động v2](report/dashboard-v2.md) | Phạm vi, quét năm vùng, Khối A/B, workflow trước/sau, kiểm soát, lộ trình và luật quyết định. |
+| [Memo quyết định](report/decision-memo.md) | Đề xuất **Tiếp tục trong phạm vi hiện tại**, kết quả, điều kiện và bước tiếp theo. |
+| [Chỉ mục báo cáo](report/README.md) | Cách đọc hồ sơ và trạng thái hoàn thiện. |
+
+**Trạng thái:** Đã cập nhật số đo thực tế theo xác nhận của người thực hiện: M1=90%, M3=8%, M4=98%, M5=0; W1 30→17, W2 45→25, W3 60→35 phút, đều tiết kiệm trên 30%. M2 tổng hợp gửi 42% chưa có cách gộp; phép tính từ thời gian ba W với trọng số bằng nhau cho 43,0%. Kỳ đo/cỡ mẫu chưa cung cấp; A1/A2 vẫn là giả thuyết. Quyết định: tiếp tục có kiểm soát, chưa xác nhận đủ điều kiện mở rộng. Xem [rà soát rubric](report/review-checklist.md) để biết phần đã kiểm và bằng chứng còn cần bổ sung.
+
+Phần dưới giữ nguyên hướng dẫn của đề bài để tiện đối chiếu.
+
 **Bài nhóm · 120 phút · mỗi nhóm nộp đúng một repo chung.** Nhóm trưởng fork repo đề bài và nộp link fork của nhóm. Thành viên không tạo repo nộp riêng. Tệp [TEAM.md](TEAM.md) ở thư mục gốc là bắt buộc và phải có đầy đủ danh sách thành viên.
 
 ## Bài tập

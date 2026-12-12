@@ -1,10 +1,17 @@
-# Khu vực bài làm
+# Báo cáo — Moon
 
-Repo đề chưa có bài giải. Người học tạo bài làm tại đây sau khi chọn tình huống và khóa phạm vi.
+**Người phụ trách:** Nguyễn Thị Khánh Linh — **MSSV:** 2A202603845.
 
-| Tạo tệp | Nội dung cần tự viết |
+**Chủ đề:** Đề xuất ChatGPT hỗ trợ nhóm học tập tổng hợp và kiểm chứng tài liệu.
+
+| Tệp bài làm | Nội dung |
 |---|---|
-| `dashboard-v2.md` | Phạm vi, 2–4 workflow, quét năm vùng, 1–2 nguyên nhân có bằng chứng, Khối A/B, luồng trước/sau, lộ trình 30–60–90 và mốc ra quyết định. Xem [hướng dẫn dashboard](../docs/05-do-luong-va-dashboard.md). |
-| `decision-memo.md` | Quyết định ngắn, bằng chứng, can thiệp, việc tiếp theo và người phụ trách. Xem [hướng dẫn memo](../docs/06-memo-va-nop-bai.md). |
+| [dashboard-v2.md](dashboard-v2.md) | Phạm vi, ba workflow, quét năm vùng, hai giả thuyết nguyên nhân và kế hoạch bằng chứng; Khối A/B; kiểm soát và bàn giao; lộ trình 30–60–90; ngưỡng quyết định. |
+| [decision-memo.md](decision-memo.md) | Đề xuất Tiếp tục trong phạm vi hiện tại, kết quả thực tế, giới hạn và việc tiếp theo. |
+| [TEAM.md](../TEAM.md) | Thông tin thành viên và đóng góp theo dữ kiện hiện có. |
 
-Đặt hai tệp Markdown trên trong fork của nhóm trưởng và dẫn link tới chúng từ README của fork. [TEAM.md](../TEAM.md) bắt buộc ở thư mục gốc, không đặt trong `report/`. Không yêu cầu báo cáo hoặc repo riêng cho từng người.
+Đọc phần trạng thái và phạm vi trước, sau đó lần theo `W# → A# → M# → quyết định`; dùng memo để xem nhanh đề xuất.
+
+Đã cập nhật số đo thực tế theo xác nhận của người thực hiện: M1=90%, M3=8%, M4=98%, M5=0; cả ba W tiết kiệm trên 30%. Giữ M2 tổng hợp 42% theo nguồn gửi và phân biệt với 43,0% tính từ thời gian ba W có trọng số bằng nhau. Kỳ đo, cỡ mẫu, cách gộp và hồ sơ QA chưa cung cấp; chưa kiểm toán dữ liệu gốc. A1/A2 vẫn là giả thuyết. Lộ trình 30–60–90 dành cho giai đoạn tiếp theo. Xem [rà soát rubric](review-checklist.md).
+
+Đề bài gốc và rubric giữ tại [docs](../docs/01-de-bai-va-chuan-bi.md) và [RUBRIC.md](../RUBRIC.md). Nộp LMS là bước riêng; push repo không đồng nghĩa đã nộp LMS.
